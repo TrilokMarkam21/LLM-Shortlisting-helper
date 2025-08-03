@@ -1,0 +1,22 @@
+# Node modules folder for backend
+node_modules/
+
+# Environment variables - do NOT commit secrets here
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional: coverage reports if you use testing coverage tools
+coverage/
+
+# OS generated files to ignore
+.DS_Store
+Thumbs.db
+
+# Optional: VS Code workspace settings for backend
+.vscode/
